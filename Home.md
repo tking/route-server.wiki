@@ -1,6 +1,6 @@
 Welcome to the route-server wiki!
 
-Requirements from IXPs on route-servers:
+Requirements from IXPs to route-servers:
 * Scalability to 1500 peers: Large IXPs (e.g., AMS-IX, DE-CIX) already have around 1000 peers growing.
 * Per Peer RIPs
 * Fast BGP conversion times (within milliseconds)
