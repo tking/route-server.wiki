@@ -13,13 +13,19 @@ Requirements from IXPs to route-servers:
 * BGP communities (https://tools.ietf.org/html/rfc1997) / Extended BGP communities (https://tools.ietf.org/html/rfc4360)
 * Multi protocol support: IPv4/IPv6 support (https://tools.ietf.org/html/rfc4760)
 * BFD (https://tools.ietf.org/html/rfc5880)
+* Configuration: Support for templates and/or peer groups
 * Looking glass service
+* GTSM (https://tools.ietf.org/html/rfc5082)
 
 ### Nice to Have
 * RPKI (https://tools.ietf.org/html/rfc6810) / BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation
 * Multi path: Add path (https://tools.ietf.org/html/draft-ietf-idr-add-paths-10)
-
+* TCP MD5 passwords (https://tools.ietf.org/html/rfc2385)
+ 
 ### Optional
 * Graceful restart (https://tools.ietf.org/html/rfc4724)
 * Route refresh (https://tools.ietf.org/html/rfc7313)
 * FlowSpec (https://tools.ietf.org/html/rfc5575)
+* BMP (https://tools.ietf.org/html/draft-ietf-grow-bmp-16)
+* MRT dumps (https://tools.ietf.org/html/rfc6396)
+* Netconf (https://tools.ietf.org/html/rfc6241)
