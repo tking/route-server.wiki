@@ -18,6 +18,7 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
 * RPKI (https://tools.ietf.org/html/rfc6810) / BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation
 * Multi path: Add path (https://tools.ietf.org/html/draft-ietf-idr-add-paths-10)
 * TCP MD5 passwords (https://tools.ietf.org/html/rfc2385)
+* SNMP (https://tools.ietf.org/html/draft-ietf-idr-bgp4-mibv2-15)
  
 ### Optional
 * Graceful restart (https://tools.ietf.org/html/rfc4724)
