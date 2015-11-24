@@ -1,7 +1,7 @@
 Requirements from IXPs to route-servers (collected from the Euro-IX Tech Mailing List):
 ### Must Haves
 * Scalability to 1500 peers: Large IXPs (e.g., AMS-IX, DE-CIX) already have around 1000 peers growing.
-* Per Peer RIPs
+* Per Peer RIBs
 * Fast BGP conversion times (within milliseconds)
 * Scalability on filters: IP Prefix (100000), BGP Neighbours (1500), AS-Path (1500), BGP communities
 * Fast reload of filters: Within 10 seconds
@@ -12,13 +12,6 @@ Requirements from IXPs to route-servers (collected from the Euro-IX Tech Mailing
 * Multi protocol support: IPv4/IPv6 support (https://tools.ietf.org/html/rfc4760)
 * BFD (https://tools.ietf.org/html/rfc5880)
 * Configuration: Support for templates and/or peer groups
-* Looking glass service
- * HTML 5 website providing looking glass service
- * BGP summary
- * Prefix info
- * Neighbour info
- * Readonly access to the route-server
- * DoS protection 
 * GTSM (https://tools.ietf.org/html/rfc5082)
 
 ### Nice to Have
