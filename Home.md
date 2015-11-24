@@ -9,7 +9,7 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
 * Multi-Core support
 * IPv4 / IPv6 support
 * BGP communities (https://tools.ietf.org/html/rfc1997) / Extended BGP communities (https://tools.ietf.org/html/rfc4360)
-* Multi protocol support: IPv4/IPv6 support (https://tools.ietf.org/html/rfc4760)
+* Multi protocol support: IPv4/IPv6 (https://tools.ietf.org/html/rfc4760)
 * BFD (https://tools.ietf.org/html/rfc5880)
 * Configuration: Support for templates and/or peer groups
 * GTSM (https://tools.ietf.org/html/rfc5082)
