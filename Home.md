@@ -1,4 +1,4 @@
-Requirements from IXPs to route-servers:
+Requirements from IXPs to route-servers (collected from the Euro-IX Tech Mailing List):
 ### Must Haves
 * Scalability to 1500 peers: Large IXPs (e.g., AMS-IX, DE-CIX) already have around 1000 peers growing.
 * Per Peer RIPs
