@@ -6,7 +6,7 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
 * Scalability on filters: IP Prefix (100000), BGP Neighbours (1500), AS-Path (1500), BGP communities
 * Fast reload of filters: Within 10 seconds
 * Decent memory requirements (less than 32GB)
-* Multii-Core support
+* Multi-Core support
 * IPv4 / IPv6 support
 * BGP communities (https://tools.ietf.org/html/rfc1997) / Extended BGP communities (https://tools.ietf.org/html/rfc4360)
 * Multi protocol support: IPv4/IPv6 support (https://tools.ietf.org/html/rfc4760)
