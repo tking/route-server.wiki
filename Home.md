@@ -13,12 +13,12 @@ Requirements from IXPs to route-servers:
 * BFD (https://tools.ietf.org/html/rfc5880)
 * Configuration: Support for templates and/or peer groups
 * Looking glass service
-** HTML 5 website providing looking glass service
-** BGP summary
-** Prefix info
-** Neighbour info
-** Readonly access to the route-server
-** DoS protection 
+ * HTML 5 website providing looking glass service
+ * BGP summary
+ * Prefix info
+ * Neighbour info
+ * Readonly access to the route-server
+ * DoS protection 
 * GTSM (https://tools.ietf.org/html/rfc5082)
 
 ### Nice to Have
