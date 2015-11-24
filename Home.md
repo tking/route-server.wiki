@@ -14,4 +14,5 @@ Requirements from IXPs to route-servers:
 * Multi path: Add path (https://tools.ietf.org/html/draft-ietf-idr-add-paths-10)
 * Graceful restart (https://tools.ietf.org/html/rfc4724)
 * Route refresh (https://tools.ietf.org/html/rfc7313)
-* RPKI / BGPSec Validation
+* RPKI (https://tools.ietf.org/html/rfc6810) / BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation 
+* BFD (https://tools.ietf.org/html/rfc5880)
