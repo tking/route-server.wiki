@@ -1,6 +1,7 @@
 Welcome to the route-server wiki!
 
 Requirements from IXPs to route-servers:
+== Must Haves ==
 * Scalability to 1500 peers: Large IXPs (e.g., AMS-IX, DE-CIX) already have around 1000 peers growing.
 * Per Peer RIPs
 * Fast BGP conversion times (within milliseconds)
@@ -9,10 +10,16 @@ Requirements from IXPs to route-servers:
 * Decent memory requirements (less than 32GB)
 * Multii-Core support
 * IPv4 / IPv6 support
-* BGP communities / Extended BGP communities
+* BGP communities (https://tools.ietf.org/html/rfc1997) / Extended BGP communities (https://tools.ietf.org/html/rfc4360)
 * Multi protocol support: IPv4/IPv6 support (https://tools.ietf.org/html/rfc4760)
+* BFD (https://tools.ietf.org/html/rfc5880)
+* Looking glass service
+
+== Nice to Have ==
+* RPKI (https://tools.ietf.org/html/rfc6810) / BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation
 * Multi path: Add path (https://tools.ietf.org/html/draft-ietf-idr-add-paths-10)
+
+== Optional ==
 * Graceful restart (https://tools.ietf.org/html/rfc4724)
 * Route refresh (https://tools.ietf.org/html/rfc7313)
-* RPKI (https://tools.ietf.org/html/rfc6810) / BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation 
-* BFD (https://tools.ietf.org/html/rfc5880)
+* FlowSpec (https://tools.ietf.org/html/rfc5575)
