@@ -1,7 +1,7 @@
 Mapping the requirements to current implementations. With current implementations released software versions for a particular implementation are meant. Available patches that are not part of a released software version are explicitly excluded from this mapping.
 
 ### "Must Haves" Requirements
-| Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
+| Requirement  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | Scalability to 1500 peers | ? | No  | No | ? |
 | Per Peer RIBs | Yes | Yes  | Yes | Yes |
@@ -17,7 +17,7 @@ Mapping the requirements to current implementations. With current implementation
 | GTSM | Yes | ? | ? | ? |
 
 ### "Nice to Have" Requirements
-| Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
+| Requirement  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | Route Flap Dampening | ? | ? | ? | ? |
 | BFD | Broken | ? | ? | ? |
@@ -26,7 +26,7 @@ Mapping the requirements to current implementations. With current implementation
 | Multi Path | Yes | ? | ? | Yes |
 
 ### "Optional" Requirements
-| Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
+| Requirement  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | TCP MD5 passwords | Yes | Yes | ? | ? |
 | Graceful restart | Yes | ? | ? | ? |
