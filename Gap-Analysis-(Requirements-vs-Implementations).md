@@ -1,4 +1,4 @@
-### "Must Have" Requirements
+### "Must Haves" Requirements
 | Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | Scalability to 1500 peers | ? | No  | No | ? |
@@ -13,4 +13,15 @@
 | Multi protocol support | Yes | Yes | ? | ? |
 | Configuration | Yes | ? | ? | ? |
 | GTSM | Yes | ? | ? | ? |
+
+### "Nice to Have" Requirements
+| Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
+| ------------- |:-------------:|:------:|:--------:|:-----:|
+| Route Flap Dampening | ? | ?  | ? | ? |
+| BFD | Broken | ?  | ? | ? |
+| RPKI Validation | Yes | ?  | ? | Yes |
+| BGPSec Validation | No | No | No | No |
+| Multi Path | Yes | ?  | ? | Yes |
+
+
 
