@@ -17,11 +17,21 @@
 ### "Nice to Have" Requirements
 | Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
-| Route Flap Dampening | ? | ?  | ? | ? |
-| BFD | Broken | ?  | ? | ? |
-| RPKI Validation | Yes | ?  | ? | Yes |
+| Route Flap Dampening | ? | ? | ? | ? |
+| BFD | Broken | ? | ? | ? |
+| RPKI Validation | Yes | ? | ? | Yes |
 | BGPSec Validation | No | No | No | No |
-| Multi Path | Yes | ?  | ? | Yes |
+| Multi Path | Yes | ? | ? | Yes |
 
-
-
+### "Optional" Requirements
+| Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
+| ------------- |:-------------:|:------:|:--------:|:-----:|
+| TCP MD5 passwords | Yes | Yes | ? | ? |
+| Graceful restart | Yes | ? | ? | ? |
+| FlowSpec | No | No | ? | ? |
+| NetConf | No | No | ? | ? |
+| NetConf over SSH | No | No | ? | ? |
+| MRT dumps | Yes | Yes | ? | Yes |
+| Route refresh | Yes | ? | ? | ? |
+| SNMP | No | No | No | No |
+| BMP | No | No | No | Yes |
