@@ -16,8 +16,8 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
 ### Nice to Have
 * Route Flap Dampening (https://tools.ietf.org/html/rfc2439)
 * BFD (https://tools.ietf.org/html/rfc5880)
-* RPKI (https://tools.ietf.org/html/rfc6810)
-* BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation
+* RPKI Validation (https://tools.ietf.org/html/rfc6810)
+* BGPSec Validation (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13)
 * Multi path: Add path (https://tools.ietf.org/html/draft-ietf-idr-add-paths-10)
  
 ### Optional 
