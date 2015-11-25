@@ -5,7 +5,7 @@ Mapping the requirements to current implementations. With current implementation
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | Scalability to 1500 peers | ? | No  | No | ? |
 | Per Peer RIBs | Yes | Yes  | Yes | Yes |
-| Fast BGP conversion times | Yes | ?  | ? | ? |
+| Fast BGP convergence times | Yes | ?  | ? | ? |
 | Scalability of filters | Yes | ?  | Yes | ? |
 | Fast reload of filters | Yes | ?  | Yes | ? |
 | Decent memory requirements | Yes | ?  | ? | ? |
