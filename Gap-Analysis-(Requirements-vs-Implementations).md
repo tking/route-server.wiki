@@ -1,3 +1,15 @@
 | Requirements  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
-| Scalability to 1500 peers      | ? | No  | No | ? |
+| Scalability to 1500 peers | ? | No  | No | ? |
+| Per Peer RIBs | Yes | Yes  | Yes | Yes |
+| Fast BGP conversion times | Yes | ?  | ? | ? |
+| Scalability of filters | Yes | ?  | Yes | ? |
+| Fast reload of filters | Yes | ?  | Yes | ? |
+| Decent memory requirements | Yes | ?  | ? | ? |
+| Multi-Core support | No | No | No | Yes |
+| Ipv4/IPv6 support | Yes | Yes | Yes | Yes |
+| (Extended) BGP communities | Yes | Yes | ? | ? |
+| Multi protocol support | Yes | Yes | ? | ? |
+| Configuration | Yes | ? | ? | ? |
+| GTSM | Yes | ? | ? | ? |
+
