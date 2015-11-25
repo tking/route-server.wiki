@@ -30,7 +30,7 @@ Mapping the requirements to current implementations. With current implementation
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | TCP MD5 passwords | Yes | Yes | ? | ? |
 | Graceful restart | Yes | ? | ? | ? |
-| FlowSpec | No | No | ? | ? |
+| FlowSpec | No | No | ? | Yes |
 | NetConf | No | No | ? | ? |
 | NetConf over SSH | No | No | ? | ? |
 | MRT dumps | Yes | Yes | ? | Yes |
