@@ -2,7 +2,7 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
 ### Must Haves
 * Scalability to 1500 peers: Large IXPs (e.g., AMS-IX, DE-CIX) already have around 1000 peers growing.
 * Per Peer RIBs
-* Fast BGP conversion times (within milliseconds)
+* Fast BGP conversion times: Within milliseconds
 * Scalability on filters: IP Prefix (100000), BGP Neighbours (1500), AS-Path (1500), BGP communities
 * Fast reload of filters: Within 10 seconds
 * Decent memory requirements (less than 32GB)
