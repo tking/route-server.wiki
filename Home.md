@@ -14,16 +14,20 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
 * GTSM (https://tools.ietf.org/html/rfc5082)
 
 ### Nice to Have
+* Route Flap Dampening (https://tools.ietf.org/html/rfc2439)
 * BFD (https://tools.ietf.org/html/rfc5880)
 * RPKI (https://tools.ietf.org/html/rfc6810) / BGPSec (https://tools.ietf.org/html/draft-ietf-sidr-bgpsec-protocol-13) Validation
 * Multi path: Add path (https://tools.ietf.org/html/draft-ietf-idr-add-paths-10)
  
-### Optional
-* Graceful restart (https://tools.ietf.org/html/rfc4724)
-* Route refresh (https://tools.ietf.org/html/rfc7313)
-* FlowSpec (https://tools.ietf.org/html/rfc5575)
-* BMP (https://tools.ietf.org/html/draft-ietf-grow-bmp-16)
-* MRT dumps (https://tools.ietf.org/html/rfc6396)
-* Netconf (https://tools.ietf.org/html/rfc6241)
-* SNMP (https://tools.ietf.org/html/draft-ietf-idr-bgp4-mibv2-15)
+### Optional RFCs
 * TCP MD5 passwords (https://tools.ietf.org/html/rfc2385)
+* Graceful restart (https://tools.ietf.org/html/rfc4724)
+* FlowSpec (https://tools.ietf.org/html/rfc5575)
+* Netconf (https://tools.ietf.org/html/rfc6241)
+* Netconf over SSH (https://tools.ietf.org/html/rfc6242)
+* MRT dumps (https://tools.ietf.org/html/rfc6396)
+* Route refresh (https://tools.ietf.org/html/rfc7313)
+
+### Optional Drafts
+* SNMP (https://tools.ietf.org/html/draft-ietf-idr-bgp4-mibv2-15)
+* BMP (https://tools.ietf.org/html/draft-ietf-grow-bmp-16)
