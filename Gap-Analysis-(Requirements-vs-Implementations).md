@@ -39,4 +39,5 @@ Mapping the requirements to current implementations. With current implementation
 | BMP | No | No | No | Yes |
 
 No* = will hopefully be a Yes in next release
-Yes* = present but not considered deprecated
+
+Yes* = present but considered deprecated
