@@ -11,29 +11,29 @@ Mapping the requirements to current implementations. With current implementation
 | Decent memory requirements | Yes | ?  | ? | ? |
 | Multi-Core support | No | No | No | Yes |
 | Ipv4/IPv6 support | Yes | Yes | Yes | Yes |
-| (Extended) BGP communities | Yes | Yes | Yes | ? |
-| Multi protocol support | Yes | Yes | Yes | ? |
-| Configuration | Yes | ? | Yes | ? |
-| GTSM | Yes | ? | Yes | ? |
+| (Extended) BGP communities | Yes | Yes | Yes | Yes |
+| Multi protocol support | Yes | Yes | Yes | Yes |
+| Configuration | Yes | ? | Yes | Yes |
+| GTSM | Yes | ? | Yes | No |
 
 ### "Nice to Have" Requirements
 | Requirement  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
-| Route Flap Dampening | ? | ? | No | ? |
-| BFD | Broken | ? | No | ? |
+| Route Flap Dampening | ? | ? | No | No |
+| BFD | Broken | ? | No | No |
 | RPKI Validation | Yes | ? | No | Yes |
 | BGPSec Validation | No | No | No | No |
-| Multi Path | Yes | ? | No | Yes |
+| Multi Path | Yes | ? | No | No |
 
 ### "Optional" Requirements
 | Requirement  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
-| TCP MD5 passwords | Yes | Yes | Yes | ? |
-| Graceful restart | Yes | ? | Yes | ? |
+| TCP MD5 passwords | Yes | Yes | Yes | Yes |
+| Graceful restart | Yes | ? | Yes | No |
 | FlowSpec | No | No | No | Yes |
-| NetConf | No | No | No | ? |
-| NetConf over SSH | No | No | No | ? |
+| NetConf | No | No | No | No |
+| NetConf over SSH | No | No | No | No |
 | MRT dumps | Yes | Yes | Yes | Yes |
-| Route refresh | Yes | ? | Yes | ? |
+| Route refresh | Yes | ? | Yes | Yes |
 | SNMP | No | No | No | No |
 | BMP | No | No | No | Yes |
