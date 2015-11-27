@@ -8,12 +8,12 @@ Mapping the requirements to current implementations. With current implementation
 | Fast BGP convergence times | Yes | ?  | Yes | ? |
 | Scalability of filters | Yes | No* | Yes | ? |
 | Fast reload of filters | Yes | No* | Yes | ? |
-| Decent memory requirements | Yes | ?  | ? | ? |
+| Decent memory requirements | Yes | Yes | ? | ? |
 | Multi-Core support | No | No | No | Yes |
 | Ipv4/IPv6 support | Yes | Yes | Yes | Yes |
 | (Extended) BGP communities | Yes | Yes | Yes | Yes |
 | Multi protocol support | Yes | Yes | Yes | Yes |
-| Configuration | Yes | ? | Yes | Yes |
+| Configuration | Yes | Yes | Yes | Yes |
 | GTSM | Yes | Yes | Yes | No |
 
 ### "Nice to Have" Requirements
