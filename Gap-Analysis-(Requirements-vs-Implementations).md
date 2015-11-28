@@ -23,13 +23,13 @@ Mapping the requirements to current implementations. With current implementation
 | BFD | Broken | No | No | No |
 | RPKI Validation | Yes | No* | No | Yes |
 | BGPSec Validation | No | No | No | No |
-| Multi Path | Yes | Yes | No | No |
+| Multi Path | Yes | Yes | No | No* |
 
 ### "Optional" Requirements
 | Requirement  | Bird          | Quagga | OpenBGPd | GoBGP |
 | ------------- |:-------------:|:------:|:--------:|:-----:|
 | TCP MD5 passwords | Yes | Yes | Yes | Yes |
-| Graceful restart | Yes | Broken | Yes | No |
+| Graceful restart | Yes | Broken | Yes | No* |
 | FlowSpec | No | No | No | Yes |
 | NetConf | No | No | No | No |
 | NetConf over SSH | No | No | No | No |
