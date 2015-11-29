@@ -35,9 +35,7 @@ Mapping the requirements to current implementations. With current implementation
 | NetConf over SSH | No | No | No | No |
 | MRT dumps | Yes | Yes | Yes | Yes |
 | Route refresh | Yes | Yes | Yes | Yes |
-| SNMP | No | Yes* | No | No |
+| SNMP | No | Yes | No | No |
 | BMP | No | No | No | Yes |
 
 No* = will hopefully be a Yes in next release
-
-Yes* = present but considered deprecated
