@@ -12,7 +12,7 @@ Mapping the requirements to current implementations. With current implementation
 | Multi-Core support | No | No | No | Yes |
 | Ipv4/IPv6 support | Yes | Yes | Yes | Yes |
 | (Extended) BGP communities | Yes | Yes | Yes | Yes |
-| Multi protocol support | Yes | Yes | Yes | Yes |
+| Multi protocol support | Yes | Yes | Yes | No |
 | Configuration | Yes | Yes | Yes | Yes |
 | GTSM | Yes | Yes | Yes | No |
 
