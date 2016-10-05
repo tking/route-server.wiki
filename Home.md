@@ -22,7 +22,8 @@ Requirements from IXPs for route-servers (collected from the Euro-IX Tech Mailin
  
 ### Optional 
 #### RFCs
-* TCP MD5 passwords (https://tools.ietf.org/html/rfc2385)
+* TCP-AO (https://tools.ietf.org/html/rfc5925)
+  * TCP MD5 passwords (https://tools.ietf.org/html/rfc2385) obsoleted by TCP-AO
 * Graceful restart (https://tools.ietf.org/html/rfc4724)
 * FlowSpec (https://tools.ietf.org/html/rfc5575)
 * Netconf (https://tools.ietf.org/html/rfc6241)
